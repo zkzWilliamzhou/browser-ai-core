@@ -1,5 +1,7 @@
 # Browser AI Core
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![npm version](https://img.shields.io/npm/v/browser-ai-core.svg)](https://npmjs.org/package/browser-ai-core)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/yourname/browser-ai-core/actions)
@@ -9,7 +11,7 @@ Browser-native AI inference engine with WebGPU and WebAssembly acceleration
 ## 🚀 Quick Start
 
 ```bash
-npm install browser-ai-core
+npm installNone github:zkzWilliamzhou/browser-ai-core
 npx browser-ai-core init ./my-ai-app
 npx browser-ai-core run -i "Hello, AI!"
 ```
