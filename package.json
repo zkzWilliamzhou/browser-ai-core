@@ -26,7 +26,7 @@
   "scripts": {
     "dev": "node dist/index.js dev",
     "run": "node dist/index.js run",
-    "test": "node dist/index.js test",
+    "test": "node --test test/smoke.test.js",
     "init": "node dist/index.js init",
     "optimize": "node dist/index.js optimize"
   },
