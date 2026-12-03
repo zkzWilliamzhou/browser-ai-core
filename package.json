@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/browser-ai-core",
+  "name": "@zkz-william/browser-ai-core",
   "version": "0.1.0",
   "description": "Browser-native AI inference engine with WebGPU and WebAssembly acceleration",
   "keywords": [
